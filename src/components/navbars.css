@@ -1,0 +1,200 @@
+/* Navbar container */
+.navbars {
+  display: flex;
+  justify-content: space-between; /* left & right separation */
+  align-items: center;
+  padding: 14px 24px;
+  background-color: #0b1120;
+  color: white;
+  border-bottom: 1px solid #1e293b;
+}
+
+/* Left section */
+.nav-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+/* React logo */
+.logo {
+  font-size: 26px;
+  color: #61dafb;
+}
+
+/* Version text */
+.version {
+  font-size: 14px;
+  color: #94a3b8;
+}
+
+/* Search input */
+.search-input {
+  padding: 8px 10px;
+  border-radius: 6px;
+  border: 1px solid #334155;
+  background-color: #020617;
+  color: white;
+  outline: none;
+  width: 160px;
+}
+
+/* Ctrl K badge */
+.shortcut {
+  background-color: #020617;
+  border: 1px solid #334155;
+  padding: 4px 6px;
+  border-radius: 4px;
+  font-size: 12px;
+  color: #94a3b8;
+}
+
+/* Right section */
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+/* Links */
+.nav-right a {
+  color: #e5e7eb;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.nav-right a:hover {
+  color: #61dafb;
+}
+
+/* Theme icon */
+.theme {
+  cursor: pointer;
+  font-size: 18px;
+}
+
+/* ===================== */
+/* RESPONSIVE DESIGN 📱 */
+/* ===================== */
+
+@media (max-width: 768px) {
+  .navbars {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 14px;
+  }
+
+  .nav-left {
+    width: 100%;
+  }
+
+  .search-input {
+    width: 100%;
+  }
+
+  .nav-right {
+    width: 100%;
+    justify-content: space-between;
+    flex-wrap: wrap;
+  }
+}
+/* Navbar container */
+.navbars {
+  display: flex;
+  justify-content: space-between; /* left & right separation */
+  align-items: center;
+  padding: 14px 24px;
+  background-color: #0b1120;
+  color: white;
+  border-bottom: 1px solid #1e293b;
+}
+
+/* Left section */
+.nav-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+/* React logo */
+.logo {
+  font-size: 26px;
+  color: #61dafb;
+}
+
+/* Version text */
+.version {
+  font-size: 14px;
+  color: #94a3b8;
+}
+
+/* Search input */
+.search-input {
+  padding: 8px 10px;
+  border-radius: 6px;
+  border: 1px solid #334155;
+  background-color: #020617;
+  color: white;
+  outline: none;
+  width: 160px;
+}
+
+/* Ctrl K badge */
+.shortcut {
+  background-color: #020617;
+  border: 1px solid #334155;
+  padding: 4px 6px;
+  border-radius: 4px;
+  font-size: 12px;
+  color: #94a3b8;
+}
+
+/* Right section */
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+/* Links */
+.nav-right a {
+  color: #e5e7eb;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.nav-right a:hover {
+  color: #61dafb;
+}
+
+/* Theme icon */
+.theme {
+  cursor: pointer;
+  font-size: 18px;
+}
+
+/* ===================== */
+/* RESPONSIVE DESIGN 📱 */
+/* ===================== */
+
+@media (max-width: 768px) {
+  .navbars {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 14px;
+  }
+
+  .nav-left {
+    width: 100%;
+  }
+
+  .search-input {
+    width: 100%;
+  }
+
+  .nav-right {
+    width: 100%;
+    justify-content: space-between;
+    flex-wrap: wrap;
+  }
+}

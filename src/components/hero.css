@@ -1,0 +1,56 @@
+ .heros {
+  height: 100vh;
+  background-color: #1f2937; /* dark background */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.heros-content {
+  color: white;
+}
+
+.heros-logo {
+  width: 100px;
+  margin-bottom: 20px;
+}
+
+.heros h1 {
+  font-size: 64px;
+  margin-bottom: 10px;
+}
+
+.heros p {
+  font-size: 22px;
+  color: #d1d5db;
+  margin-bottom: 30px;
+}
+
+.heros-buttons {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+}
+
+.btn {
+  padding: 12px 28px;
+  font-size: 16px;
+  border-radius: 30px;
+  border: none;
+  cursor: pointer;
+}
+
+.primary {
+  background-color: #61dafb;
+  color: #000;
+}
+
+.secondary {
+  background-color: transparent;
+  border: 1px solid #6b7280;
+  color: white;
+}
+.btn:hover {
+  opacity: 0.9;
+}
